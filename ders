@@ -1,0 +1,15 @@
+toplam = 0
+
+for gun in range(1, 6):
+    sure = int(input(f"{gun}. gün çalışma süresi: "))
+    toplam += sure
+
+ortalama = toplam / 5
+
+print("Toplam:", toplam)
+print("Ortalama:", ortalama)
+
+if ortalama >= 60:
+    print("Hedefe ulaşıldı.")
+else:
+    print("Hedefe ulaşılamadı.")
