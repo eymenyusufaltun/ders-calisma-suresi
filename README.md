@@ -1,2 +1,2 @@
 # ders-calisma-suresi
-bir jafta boyunca toplam çalışma süresi ve ortalama
+bir hafta boyunca toplam çalışma süresi ve ortalama
